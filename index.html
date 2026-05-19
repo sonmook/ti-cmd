@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TI Commands — Guia de Suporte</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2306b6d4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='900' font-size='18' fill='%230a0e17'>%3E_</text></svg>">
+  <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2306b6d4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='900' font-size='18' fill='%230a0e17'>%3E_</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#">
+      <div class="logo-icon">&gt;_</div>
+      TI·CMD
+    </a>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Buscar comando ou descrição..." autocomplete="off">
+      <span class="search-icon">⌕</span>
+    </div>
+    <div class="header-stats">
+      <div class="stat-item">Comandos: <span id="totalCount">0</span></div>
+      <div class="stat-item">Categorias: <span>6</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-badge">⚡ Guia de Suporte de TI</div>
+  <h1>Comandos<br><em>Essenciais</em> para Suporte</h1>
+  <p>Referência rápida para técnicos de TI. Encontre, copie e aplique os comandos certos na hora certa.</p>
+</section>
+
+<div class="filters-wrapper">
+  <div class="filter-label">Filtrar por Categoria</div>
+  <div class="tabs" id="catTabs">
+    <button class="tab-btn active" data-tab="all"><span class="dot"></span>Todos</button>
+    <button class="tab-btn" data-tab="performance"><span class="dot"></span>Performance</button>
+    <button class="tab-btn" data-tab="rede"><span class="dot"></span>Rede & Internet</button>
+    <button class="tab-btn" data-tab="sistema"><span class="dot"></span>Sistema</button>
+    <button class="tab-btn" data-tab="seguranca"><span class="dot"></span>Segurança</button>
+    <button class="tab-btn" data-tab="usuarios"><span class="dot"></span>Usuários & Permissões</button>
+    <button class="tab-btn" data-tab="disco"><span class="dot"></span>Disco & Arquivos</button>
+  </div>
+</div>
+
+<div class="filters-wrapper" style="margin-bottom:1rem">
+  <div class="filter-label">Filtrar por Ferramenta</div>
+  <div class="tabs" id="toolTabs">
+    <button class="tab-btn active" data-tool="all-tools"><span class="dot"></span>Todas as Ferramentas</button>
+    <button class="tab-btn" data-tool="cmd"><span class="dot"></span>CMD</button>
+    <button class="tab-btn" data-tool="powershell"><span class="dot"></span>PowerShell</button>
+    <button class="tab-btn" data-tool="run"><span class="dot"></span>Run / MMC (.msc / .cpl)</button>
+    <button class="tab-btn" data-tool="regedit"><span class="dot"></span>Regedit</button>
+  </div>
+</div>
+
+<div class="legend">
+  <span class="legend-label">Legenda:</span>
+  <div class="legend-item"><span class="tool-badge cmd">CMD</span> Prompt de Comando</div>
+  <div class="legend-item"><span class="tool-badge powershell">PS</span> PowerShell</div>
+  <div class="legend-item"><span class="tool-badge run">RUN</span> Win+R / Executar</div>
+  <div class="legend-item"><span class="tool-badge regedit">REG</span> Editor de Registro</div>
+</div>
+
+<main class="main" id="mainContent"></main>
+
+<div class="empty" id="emptyState">
+  <h3>Nenhum resultado encontrado</h3>
+  <p>Tente buscar por outro termo ou limpe o filtro.</p>
+</div>
+
+<div class="toast" id="toast">✓ Comando copiado!</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
