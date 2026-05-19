@@ -44,9 +44,7 @@ Se quiser rodar este guia na sua própria máquina de suporte, siga os passos ab
 Para garantir uma manutenção simples e boas práticas de código, o projeto está organizado da seguinte forma:
 
 ```text
-├── css/
-│   └── styles.css      # Estilização completa e variáveis de cores (Dark Mode)
-├── js/
-│   └── scripts.js      # Banco de dados dos comandos e lógica de busca/filtros
+├── styles.css      # Estilização completa e variáveis de cores (Dark Mode)
+├── scripts.js      # Banco de dados dos comandos e lógica de busca/filtros
 ├── index.html          # Estrutura base da aplicação
 └── README.md           # Documentação oficial do projeto
